@@ -1,0 +1,517 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justitia Primera Legas | Firma Hukum Terpercaya</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: { 
+                            800: '#1a2b4c', 
+                            900: '#0f172a' 
+                        },
+                        gold: { 
+                            500: '#d4af37', 
+                            600: '#b5952f' 
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html { 
+            scroll-behavior: smooth; 
+        }
+        .hero-bg {
+            /* Fallback warna jika gambar gagal dimuat */
+            background-color: #0f172a; 
+            background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 bg-navy-900 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <i data-lucide="scale" class="text-gold-500 w-8 h-8"></i>
+                    <a href="#" class="font-serif text-xl md:text-2xl font-bold tracking-wide">
+                        Justitia Primera <span class="text-gold-500">Legas</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-6 items-center font-medium text-sm tracking-wide">
+                    <a href="#beranda" class="hover:text-gold-500 transition-colors">Beranda</a>
+                    <a href="#tentang" class="hover:text-gold-500 transition-colors">Tentang Kami</a>
+                    <a href="#layanan" class="hover:text-gold-500 transition-colors">Layanan</a>
+                    <a href="#panduan" class="hover:text-gold-500 transition-colors">Panduan</a>
+                    <a href="#kontak" class="bg-gold-500 text-navy-900 px-5 py-2 rounded font-semibold hover:bg-gold-600 transition-colors">Konsultasi</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i data-lucide="menu" class="w-7 h-7"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-t border-navy-800 absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#beranda" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-500 hover:bg-navy-800 rounded-md">Beranda</a>
+                <a href="#tentang" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-500 hover:bg-navy-800 rounded-md">Tentang Kami</a>
+                <a href="#layanan" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-500 hover:bg-navy-800 rounded-md">Layanan</a>
+                <a href="#panduan" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-500 hover:bg-navy-800 rounded-md">Panduan Konsultasi</a>
+                <a href="#kontak" class="block px-3 py-3 mt-4 text-center text-base font-medium bg-gold-500 text-navy-900 rounded-md">Konsultasi Gratis</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero-bg min-h-screen flex items-center pt-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center space-x-2 bg-navy-800/60 border border-gold-500/30 px-4 py-2 rounded-full mb-6">
+                    <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
+                    <span class="text-gold-500 text-sm font-medium tracking-wider uppercase">Firma Hukum Terpercaya</span>
+                </div>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white leading-tight mb-6">
+                    Keadilan adalah Hak Anda, <br />
+                    <span class="text-gold-500">Kami yang Memperjuangkannya.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-10 leading-relaxed max-w-2xl">
+                    Justitia Primera Legas hadir memberikan solusi hukum berintegritas, profesional, dan strategis untuk melindungi hak serta kepentingan bisnis maupun pribadi Anda.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#kontak" class="bg-gold-500 text-navy-900 px-8 py-4 rounded font-bold text-center hover:bg-gold-600 transition-all flex items-center justify-center">
+                        Konsultasi Sekarang <i data-lucide="chevron-right" class="ml-2 w-5 h-5"></i>
+                    </a>
+                    <a href="#panduan" class="border border-white text-white px-8 py-4 rounded font-semibold text-center hover:bg-white hover:text-navy-900 transition-all flex items-center justify-center">
+                        Pelajari Prosesnya
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami -->
+    <section id="tentang" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <!-- Ditambahkan onerror agar jika gambar error, diganti otomatis -->
+                    <img 
+                        src="https://images.unsplash.com/photo-1505664177941-6d6ea0ee4e2c?auto=format&fit=crop&q=80" 
+                        alt="Tim Pengacara" 
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x1000/1a2b4c/d4af37?text=Justitia+Primera+Legas';"
+                        class="rounded-lg shadow-2xl relative z-10 w-full object-cover h-[500px]"
+                    >
+                    <!-- Decorative element -->
+                    <div class="absolute -bottom-6 -right-6 w-full h-full border-4 border-gold-500 rounded-lg z-0"></div>
+                </div>
+                <div>
+                    <h4 class="text-gold-500 font-bold uppercase tracking-wider text-sm mb-2">Tentang Kami</h4>
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-navy-900 mb-6">Dedikasi Tinggi untuk Setiap Klien Kami</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        **Justitia Primera Legas** didirikan dengan satu tujuan utama: memberikan bantuan hukum dengan standar profesionalisme tertinggi. Kami memahami bahwa setiap kasus hukum memiliki keunikannya tersendiri, oleh karena itu kami menerapkan pendekatan yang personal dan strategis.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Dengan tim pengacara yang berpengalaman dan memiliki pemahaman mendalam tentang sistem hukum Indonesia, kami berkomitmen untuk menjadi perisai dan pendamping setia dalam setiap langkah hukum Anda.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="flex items-start space-x-3">
+                            <i data-lucide="check-circle" class="text-gold-500 w-6 h-6 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <h5 class="font-bold text-navy-900">Integritas</h5>
+                                <p class="text-sm text-gray-500">Transparansi penuh dalam proses.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i data-lucide="check-circle" class="text-gold-500 w-6 h-6 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <h5 class="font-bold text-navy-900">Profesional</h5>
+                                <p class="text-sm text-gray-500">Tim ahli bersertifikasi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Area Praktik / Layanan -->
+    <section id="layanan" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h4 class="text-gold-500 font-bold uppercase tracking-wider text-sm mb-2">Area Praktik</h4>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-navy-900 mb-4">Layanan Hukum Kami</h2>
+                <p class="text-gray-600">Fokus kami mencakup berbagai ranah hukum untuk memastikan seluruh hak Anda di mata hukum terlindungi dengan sempurna.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group transform hover:-translate-y-2">
+                    <div class="w-14 h-14 bg-navy-900/5 rounded-lg flex items-center justify-center text-navy-900 mb-6 group-hover:bg-navy-900 group-hover:text-gold-500 transition-colors">
+                        <i data-lucide="briefcase"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-navy-900 mb-3">Hukum Perusahaan</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Pendirian PT, merger, akuisisi, restrukturisasi, kontrak bisnis, dan kepatuhan hukum korporasi (Legal Compliance).</p>
+                </div>
+
+                <!-- Service 2: Hukum Keluarga Islam -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group transform hover:-translate-y-2 border-b-4 border-b-gold-500">
+                    <div class="w-14 h-14 bg-navy-900/5 rounded-lg flex items-center justify-center text-navy-900 mb-6 group-hover:bg-navy-900 group-hover:text-gold-500 transition-colors">
+                        <i data-lucide="moon"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-navy-900 mb-3">Hukum Keluarga Islam</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Sengketa kewarisan (Faraid), perceraian di Pengadilan Agama, hak asuh anak (Hadhanah), dan sengketa ekonomi syariah.</p>
+                </div>
+
+                <!-- Service 3: Hukum Keluarga Umum -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group transform hover:-translate-y-2">
+                    <div class="w-14 h-14 bg-navy-900/5 rounded-lg flex items-center justify-center text-navy-900 mb-6 group-hover:bg-navy-900 group-hover:text-gold-500 transition-colors">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-navy-900 mb-3">Hukum Keluarga (Sipil)</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Penanganan perceraian di Pengadilan Negeri (Non-Muslim), adopsi anak, pencatatan pernikahan, dan sengketa gono-gini.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group transform hover:-translate-y-2">
+                    <div class="w-14 h-14 bg-navy-900/5 rounded-lg flex items-center justify-center text-navy-900 mb-6 group-hover:bg-navy-900 group-hover:text-gold-500 transition-colors">
+                        <i data-lucide="scale"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-navy-900 mb-3">Hukum Pidana</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Pendampingan penuh dari tingkat penyelidikan kepolisian, kejaksaan, hingga persidangan untuk kasus pidana umum dan khusus.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group transform hover:-translate-y-2">
+                    <div class="w-14 h-14 bg-navy-900/5 rounded-lg flex items-center justify-center text-navy-900 mb-6 group-hover:bg-navy-900 group-hover:text-gold-500 transition-colors">
+                        <i data-lucide="hard-hat"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-navy-900 mb-3">Hukum Ketenagakerjaan</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Perselisihan Hubungan Industrial (PHI), PHK sepihak, penyusunan Peraturan Perusahaan (PP), dan hak kompensasi pekerja.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group transform hover:-translate-y-2">
+                    <div class="w-14 h-14 bg-navy-900/5 rounded-lg flex items-center justify-center text-navy-900 mb-6 group-hover:bg-navy-900 group-hover:text-gold-500 transition-colors">
+                        <i data-lucide="gavel"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-navy-900 mb-3">Litigasi & Sengketa</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Representasi di pengadilan untuk sengketa perdata, wanprestasi kontrak, perbuatan melawan hukum (PMH), dan arbitrase.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Edukasi: Panduan Konsultasi & FAQ -->
+    <section id="panduan" class="py-24 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h4 class="text-gold-500 font-bold uppercase tracking-wider text-sm mb-2">Pusat Edukasi Klien</h4>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-navy-900 mb-4">Bagaimana Kami Bekerja?</h2>
+                <p class="text-gray-600">Kami membuat proses hukum menjadi lebih transparan, mudah dipahami, dan tidak mengintimidasi klien.</p>
+            </div>
+
+            <!-- Tahapan Konsultasi -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-20 relative">
+                <!-- Garis Penghubung (Hanya di Desktop) -->
+                <div class="hidden md:block absolute top-1/4 left-10 right-10 h-0.5 bg-gray-200 z-0"></div>
+
+                <!-- Langkah 1 -->
+                <div class="relative z-10 flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-navy-900 text-gold-500 rounded-full flex items-center justify-center font-bold text-2xl mb-4 border-4 border-white shadow-lg">1</div>
+                    <h4 class="text-lg font-bold text-navy-900 mb-2">Jadwalkan Sesi</h4>
+                    <p class="text-sm text-gray-500">Hubungi kami melalui formulir di bawah, WhatsApp, atau email untuk mengatur jadwal temu.</p>
+                </div>
+
+                <!-- Langkah 2 -->
+                <div class="relative z-10 flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-navy-900 text-gold-500 rounded-full flex items-center justify-center font-bold text-2xl mb-4 border-4 border-white shadow-lg">2</div>
+                    <h4 class="text-lg font-bold text-navy-900 mb-2">Konsultasi Awal</h4>
+                    <p class="text-sm text-gray-500">Pertemuan tatap muka / online. Ceritakan masalah Anda dengan aman, kami menjamin kerahasiaan 100%.</p>
+                </div>
+
+                <!-- Langkah 3 -->
+                <div class="relative z-10 flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-navy-900 text-gold-500 rounded-full flex items-center justify-center font-bold text-2xl mb-4 border-4 border-white shadow-lg">3</div>
+                    <h4 class="text-lg font-bold text-navy-900 mb-2">Analisis & Strategi</h4>
+                    <p class="text-sm text-gray-500">Tim kami akan mengkaji bukti/dokumen yang ada dan menyusun strategi hukum paling menguntungkan.</p>
+                </div>
+
+                <!-- Langkah 4 -->
+                <div class="relative z-10 flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-gold-500 text-navy-900 rounded-full flex items-center justify-center font-bold text-2xl mb-4 border-4 border-white shadow-lg">4</div>
+                    <h4 class="text-lg font-bold text-navy-900 mb-2">Tindakan Hukum</h4>
+                    <p class="text-sm text-gray-500">Ekseskusi rencana, mulai dari mediasi damai di luar pengadilan hingga peradilan litigasi jika diperlukan.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Accordion -->
+            <div class="max-w-3xl mx-auto bg-gray-50 p-8 rounded-2xl border border-gray-100">
+                <h3 class="text-2xl font-serif font-bold text-navy-900 mb-6 text-center">Tanya Jawab Seputar Konsultasi</h3>
+                
+                <div class="space-y-4">
+                    <!-- FAQ 1 -->
+                    <div class="border border-gray-200 rounded-lg bg-white overflow-hidden">
+                        <button class="faq-btn w-full px-6 py-4 text-left font-semibold text-navy-900 flex justify-between items-center focus:outline-none">
+                            <span>Apa yang harus saya persiapkan sebelum konsultasi?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gold-500 transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-4 text-gray-600 text-sm">
+                            Bawalah semua dokumen yang berkaitan dengan kasus Anda. Misalnya, untuk kasus perceraian: Buku Nikah, KTP, dan Akta Lahir Anak. Untuk kasus kontrak: salinan perjanjian asli, bukti transfer, dan riwayat chat/email. Semakin lengkap bukti, semakin akurat analisis kami.
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="border border-gray-200 rounded-lg bg-white overflow-hidden">
+                        <button class="faq-btn w-full px-6 py-4 text-left font-semibold text-navy-900 flex justify-between items-center focus:outline-none">
+                            <span>Apakah data dan cerita saya dijamin kerahasiaannya?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gold-500 transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-4 text-gray-600 text-sm">
+                            Tentu 100%. Sesuai dengan Kode Etik Advokat Indonesia, kami terikat kewajiban untuk menjaga kerahasiaan setiap informasi dari klien, meskipun Anda pada akhirnya tidak jadi menggunakan jasa kami.
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="border border-gray-200 rounded-lg bg-white overflow-hidden">
+                        <button class="faq-btn w-full px-6 py-4 text-left font-semibold text-navy-900 flex justify-between items-center focus:outline-none">
+                            <span>Apakah ada biaya untuk konsultasi awal?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gold-500 transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-4 text-gray-600 text-sm">
+                            Konsultasi awal singkat via telepon/WhatsApp tidak dipungut biaya (gratis). Namun, untuk konsultasi tatap muka atau telaah dokumen secara mendalam (Legal Opinion), akan dikenakan *Consultation Fee* yang jumlahnya akan diinformasikan di awal secara transparan.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Kontak Section -->
+    <section id="kontak" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl overflow-hidden shadow-xl border border-gray-100 flex flex-col lg:flex-row">
+                
+                <!-- Contact Info -->
+                <div class="lg:w-2/5 bg-navy-900 text-white p-10 md:p-12 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-3xl font-serif font-bold mb-4">Mari Berdiskusi</h3>
+                        <p class="text-gray-300 mb-10 leading-relaxed">
+                            Jangan biarkan masalah berlarut-larut. Tim Justitia Primera Legas siap merespons kebutuhan hukum Anda dengan segera.
+                        </p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <i data-lucide="map-pin" class="text-gold-500 w-6 h-6 mt-1 flex-shrink-0"></i>
+                                <div>
+                                    <h5 class="font-bold text-white mb-1">Lokasi Kantor</h5>
+                                    <p class="text-gray-300 text-sm">Gedung Justitia Tower Lt. 12<br>Jl. Jend. Sudirman Kav. 45<br>Jakarta Selatan, 12930</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <i data-lucide="phone" class="text-gold-500 w-6 h-6 mt-1 flex-shrink-0"></i>
+                                <div>
+                                    <h5 class="font-bold text-white mb-1">Hubungi Kami</h5>
+                                    <p class="text-gray-300 text-sm">+62 21 5555 8888 (Kantor)<br>+62 811 9999 7777 (WhatsApp/Darurat)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="lg:w-3/5 p-10 md:p-12">
+                    <h3 class="text-2xl font-serif font-bold text-navy-900 mb-6">Mulai Konsultasi Anda</h3>
+                    <form onsubmit="event.preventDefault(); alert('Pesan berhasil terkirim! Tim kami akan segera menghubungi Anda.');" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nama Lengkap</label>
+                                <input type="text" id="name" required class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-navy-900 focus:border-navy-900 outline-none transition-colors" placeholder="Cth: Budi Santoso">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Nomor WhatsApp</label>
+                                <input type="tel" id="phone" required class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-navy-900 focus:border-navy-900 outline-none transition-colors" placeholder="0812xxxx">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="service" class="block text-sm font-medium text-gray-700 mb-1">Kategori Masalah Hukum</label>
+                            <select id="service" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-navy-900 focus:border-navy-900 outline-none transition-colors bg-white">
+                                <option disabled selected>Pilih kategori yang paling sesuai...</option>
+                                <option value="keluarga-islam">Hukum Keluarga Islam (Waris, Cerai Agama)</option>
+                                <option value="keluarga-sipil">Hukum Keluarga Sipil (Cerai PN, Adopsi)</option>
+                                <option value="perusahaan">Hukum Perusahaan & Bisnis</option>
+                                <option value="pidana">Kasus Pidana / Kriminal</option>
+                                <option value="ketenagakerjaan">Ketenagakerjaan / PHK</option>
+                                <option value="lainnya">Lainnya / Saya tidak yakin</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Ceritakan Ringkasan Kasus Anda</label>
+                            <textarea id="message" rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-navy-900 focus:border-navy-900 outline-none transition-colors resize-none" placeholder="Jelaskan secara singkat apa yang sedang terjadi agar kami bisa menugaskan pengacara yang tepat..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-navy-900 text-white font-bold py-4 rounded-md hover:bg-navy-800 transition-colors flex justify-center items-center">
+                            Kirim Pesan Ke Pengacara
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 pt-16 pb-8 border-t-4 border-gold-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div class="lg:col-span-1">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <i data-lucide="scale" class="text-gold-500 w-8 h-8"></i>
+                        <span class="font-serif text-xl font-bold text-white tracking-wide">
+                            Justitia Primera <span class="text-gold-500">Legas</span>
+                        </span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Menjadi firma hukum terdepan di Indonesia yang memberikan pelayanan hukum terbaik, terpercaya, dan berorientasi pada hasil yang nyata bagi klien.
+                    </p>
+                </div>
+
+                <!-- Tautan Cepat -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 font-serif">Tautan Cepat</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#beranda" class="hover:text-gold-500 transition-colors">Beranda</a></li>
+                        <li><a href="#tentang" class="hover:text-gold-500 transition-colors">Profil Firma</a></li>
+                        <li><a href="#layanan" class="hover:text-gold-500 transition-colors">Area Praktik</a></li>
+                        <li><a href="#panduan" class="hover:text-gold-500 transition-colors">Panduan Konsultasi</a></li>
+                    </ul>
+                </div>
+
+                <!-- Layanan -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 font-serif">Fokus Kami</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><span class="hover:text-gold-500 transition-colors cursor-pointer">Hukum Perusahaan</span></li>
+                        <li><span class="hover:text-gold-500 transition-colors cursor-pointer">Keluarga Islam & Sipil</span></li>
+                        <li><span class="hover:text-gold-500 transition-colors cursor-pointer">Hukum Pidana</span></li>
+                        <li><span class="hover:text-gold-500 transition-colors cursor-pointer">Ketenagakerjaan</span></li>
+                    </ul>
+                </div>
+
+                <!-- Jam Operasional -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 font-serif">Jam Operasional</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex justify-between border-b border-gray-800 pb-2">
+                            <span>Senin - Jumat</span>
+                            <span>09:00 - 17:00</span>
+                        </li>
+                        <li class="flex justify-between border-b border-gray-800 pb-2">
+                            <span>Sabtu</span>
+                            <span>Dengan Perjanjian</span>
+                        </li>
+                        <li class="flex justify-between pb-2">
+                            <span>Minggu</span>
+                            <span class="text-red-400">Tutup</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 Justitia Primera Legas. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // 1. Inisialisasi Icons
+        lucide.createIcons();
+
+        // 2. Mobile Menu Toggle Logic
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            
+            // Ganti ikon menu/tutup
+            if(menu.classList.contains('hidden')) {
+                btn.innerHTML = '<i data-lucide="menu" class="w-7 h-7"></i>';
+            } else {
+                btn.innerHTML = '<i data-lucide="x" class="w-7 h-7"></i>';
+            }
+            // Render ulang ikon yang baru disisipkan
+            lucide.createIcons();
+        });
+
+        // 3. Efek Scroll Navbar
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('py-2', 'bg-navy-900/95', 'backdrop-blur-md');
+                navbar.classList.remove('py-4', 'bg-navy-900');
+            } else {
+                navbar.classList.add('py-4', 'bg-navy-900');
+                navbar.classList.remove('py-2', 'bg-navy-900/95', 'backdrop-blur-md');
+            }
+        });
+
+        // 4. Logika FAQ Accordion
+        const faqButtons = document.querySelectorAll('.faq-btn');
+        faqButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                // Toggle kelas hidden pada konten
+                content.classList.toggle('hidden');
+                
+                // Putar ikon panah
+                if (content.classList.contains('hidden')) {
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
